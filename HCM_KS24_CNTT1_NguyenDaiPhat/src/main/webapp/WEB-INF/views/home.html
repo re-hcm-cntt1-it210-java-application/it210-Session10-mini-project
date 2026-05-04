@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Trang chủ</h2>
+<a href="/borrow">Đăng ký mượn</a>
+
+<div th:if="${success}" style="color:green">
+    <p th:text="${success}"></p>
+</div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Form mượn thiết bị</h2>
+
+<form th:action="@{/borrow}" th:object="${booking}" method="post">
+
+  Tên: <input th:field="*{fullName}" />
+  <p th:errors="*{fullName}"></p>
+
+  Mã SV: <input th:field="*{studentCode}" />
+  <p th:errors="*{studentCode}"></p>
+
+  Email: <input th:field="*{email}" />
+  <p th:errors="*{email}"></p>
+
+  Số lượng: <input type="number" th:field="*{quantity}" />
+  <p th:errors="*{quantity}"></p>
+
+  Ngày mượn: <input type="date" th:field="*{borrowDate}" />
+  <p th:errors="*{borrowDate}"></p>
+
+  Ngày trả: <input type="date" th:field="*{returnDate}" />
+  <p th:errors="*{returnDate}"></p>
+
+  Lý do: <textarea th:field="*{reason}"></textarea>
+  <p th:errors="*{reason}"></p>
+
+  <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
